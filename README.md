@@ -1,7 +1,7 @@
 # Robotic Object Generator
 
-**Generative 3D Object Modeling for Robust Robot Manipulation in ROS 2**: accepted and
-presented at IEEE ICARM 2026 (Paris, 21–23 July 2026; proceedings forthcoming).
+**Generative 3D Object Modeling for Robust Robot Manipulation in ROS 2**: published at
+IEEE ICARM 2026 (Paris, 21–23 July 2026), pp. 123–128, doi:[10.1109/ICARM69740.2026.11774720](https://doi.org/10.1109/ICARM69740.2026.11774720).
 Project page: <https://gen3d-research.github.io/3d_generator/>
 
 A lightweight, dataset-free framework for generating diverse 3D objects suitable for robotic
@@ -357,17 +357,18 @@ We estimate parallel-jaw graspability without a grasp database by counting antip
 
 ## Citation
 
-If you use this in research, please cite (proceedings forthcoming):
+If you use this in research, please cite:
 ```bibtex
 @inproceedings{albatati2026generative3d,
   title     = {Generative 3D Object Modeling for Robust Robot Manipulation in ROS 2},
   author    = {Al-Batati, Abdulrahman S. and Alhabashi, Yasser and Gabr, Khaled
                and Sibaee, Serry and Abdelkader, Mohamed and Boulila, Wadii},
-  booktitle = {Proceedings of the 2026 International Conference on Advanced
-               Robotics and Mechatronics (ICARM)},
+  booktitle = {2026 International Conference on Advanced Robotics and Mechatronics (ICARM)},
+  publisher = {IEEE},
   address   = {Paris, France},
   year      = {2026},
-  note      = {Accepted and presented; proceedings forthcoming},
+  pages     = {123--128},
+  doi       = {10.1109/ICARM69740.2026.11774720},
 }
 ```
 
